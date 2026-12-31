@@ -8,5 +8,6 @@ export default defineConfig({
   integrations: [sitemap(), mdx()],
   redirects: {
     "/posts": "/",
+    "/posts/why-computer-engineering": "/posts/why-computer-science/",
   },
 });
